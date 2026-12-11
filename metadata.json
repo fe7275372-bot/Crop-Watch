@@ -1,0 +1,6 @@
+{
+  "name": "Crop Watch – Bukidnon Agricultural Market Price Monitoring System",
+  "description": "Agricultural market price monitoring and posting system for farmers, vendors, consumers, and administrators across Bukidnon, Philippines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
